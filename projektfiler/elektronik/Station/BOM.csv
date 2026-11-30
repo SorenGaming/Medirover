@@ -1,6 +1,8 @@
 ﻿Antal;Referencer;Komponent;Bemærkning
+1;D301;5 mm status-LED 1;Aktiv høj, farve efter bestykning.
+1;D302;5 mm status-LED 2;Aktiv høj, farve efter bestykning.
 1;PS101;5 V DC / 1 A / 5 W*;"Brugerens 5 W-adapter behandles som reguleret 5 V DC / 1 A. Spænding og stikpolaritet er designantagelse, ikke fotoverificeret. Tilslut efter + og -; kontakt-/stiktype fastlægges ved montage."
 1;SW101;Afbryder;Valgt / bestykning kontrolleres
 1;SW201;Trykknap / 4 ben / NO;"To internt forbundne benpar. Par identificeres med kontinuitet; normalt åben mellem par."
 1;U101;ESP-32D / DevKitC V4 / 38 ben;"38 ben fra ITT Lab/producentpinout; eksisterende kortmærkning verificeres"
-1;U201;3144 Hall / aktiv lav;Fjern R1 på modulet. Forsyn modulet med 5 V og træk S op til 3,3 V via R201.
+1;U201;3144 Hall / aktiv lav;"Urørt 3144-modul ved 5 V. R201=1k til 5 V; R202=10k i serie og R203=15k til GND giver aktiv lav til GPIO4. Kontrollér ca. 3 V uden magnet og under 0,3 V med magnet før ESP32 tilsluttes."

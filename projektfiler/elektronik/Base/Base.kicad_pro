@@ -4,7 +4,7 @@
     "version": 1
   },
   "text_variables": {
-    "REV": "0.15",
+    "REV": "0.22",
     "STATUS": "Designvalg med markerede antagelser; hardwaretest afventer"
   }
 }

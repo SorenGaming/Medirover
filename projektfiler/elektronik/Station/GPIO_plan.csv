@@ -1,3 +1,5 @@
 ﻿GPIO;Net;Fysisk headerben;Status
-GPIO4;HALL_FIXED;J3.13;Revision 0.7
-GPIO13;ACK_STATION;J2.15;Revision 0.7
+GPIO4;HALL_FIXED;J3.13;Station 0.21: netnavn vist i skemaet
+GPIO13;ACK_STATION;J2.15;Station 0.21: netnavn vist i skemaet
+GPIO22;STATUS_LED_1;J3.3;Station 0.21: netnavn vist i skemaet, aktiv høj
+GPIO21;STATUS_LED_2;J3.6;Station 0.21: netnavn vist i skemaet, aktiv høj
