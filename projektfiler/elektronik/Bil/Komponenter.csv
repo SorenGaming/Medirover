@@ -25,15 +25,13 @@ D201;1N5819;Medirover:1N5819;Bil;"1N5819 Schottky i serie fra 5V_AUX til ESP32-k
 D502;1N5819;Medirover:1N5819;Bil;Gennemføringsdel til hulprint.;no
 D510;Front: 12 x RGB -> hvid;Medirover:WS2812B_ring_12;Bil;Valgt af bruger;no
 D511;Bag: 12 x RGB -> rød;Medirover:WS2812B_ring_12;Bil;Valgt af bruger;no
-J101;USB-C breakout / NB10000 Gen 3;Medirover:USB_C_Receptacle_USB2.0_16P_Compact;Bil;Brugerens USB-C breakout til VIN. VBUS 5 V og fælles GND. Præcis terminalrækkefølge og eventuelle indbyggede Rd kontrolleres.;no
-J102;USB-C breakout / NB10000 Gen 1;Medirover:USB_C_Receptacle_USB2.0_16P_Compact;Bil;Brugerens USB-C breakout til VIN. VBUS 5 V og fælles GND. Præcis terminalrækkefølge og eventuelle indbyggede Rd kontrolleres.;no
+J101;USB-C breakout / NB10000 Gen 3;Medirover:USB_C_Receptacle_USB2.0_16P_Compact;Bil;Brugerens USB-C breakout til VIN. VBUS 5 V og fælles GND. Præcis terminalrækkefølge kontrolleres. To indbyggede 5,1 kΩ Rd på CC1 og CC2.;no
+J102;USB-C breakout / NB10000 Gen 1;Medirover:USB_C_Receptacle_USB2.0_16P_Compact;Bil;Brugerens USB-C breakout til VIN. VBUS 5 V og fælles GND. Præcis terminalrækkefølge kontrolleres. To indbyggede 5,1 kΩ Rd på CC1 og CC2.;no
 JP302;Encoder 5 V / lukket;Medirover:Jumper_2_Closed_Compact;Bil;Montér jumper. Encoderne skal have 5 V: deres 10k pull-up og R314-R317 giver 3,0 V signal.;no
 M301;Venstre: JGA25-371 / 6 V / 100 RPM;Medirover:JGA25_371_encoder;Bil;SKU-GS20173-05. Encoder 5 V. A/B er open-collector med 10k pull-up på encoderprintet (målt). A/B går direkte til GPIO35/32 med 15k til GND (R317/R314), rev 30.;no
 M302;Højre: JGA25-371 / 6 V / 100 RPM;Medirover:JGA25_371_encoder;Bil;SKU-GS20173-05. Encoder 5 V. A/B er open-collector med 10k pull-up på encoderprintet (målt). A/B går direkte til GPIO33/25 med 15k til GND (R315/R316), rev 30.;no
 M501;MG90S / lågeservo;Medirover:Servo_MG90S;Bil;"Valgt af bruger. 5 V; strøm og mekaniske endepunkter afprøves.";no
 M502;Usongshine / 12 V / 3010;Medirover:Blaeser_12V;Bil;Usongshine 12 V, 2 ledere. 3010 (30 × 30 × 10 mm) oplyst af bruger. Designramme højst 0,20 A ved 12 V. Kontrollér mærkestrøm og startstrøm.;no
-R103;5k1 / 1%;Medirover:R_Compact;Bil;"Én Rd pr. CC-ben; indbygget på modtagerprint ELLER ekstern, ikke begge.";no
-R104;5k1 / 1%;Medirover:R_Compact;Bil;"Én Rd pr. CC-ben; indbygget på modtagerprint ELLER ekstern, ikke begge.";no
 R301;1k;Medirover:R_Compact;Bil;Seriemodstand 1 kΩ fra GPIO til MX1508 IN. Begrænser strømmen ind i en strømløs MX1508, når Gen 3 (motorgren) ikke er sat i. Afløser 100 Ω (rev 22).;no
 R302;100k;Medirover:R_Compact;Bil;Pull-down 100 kΩ på MX1508 IN: motoren står stille under ESP32-opstart og reset.;no
 R303;1k;Medirover:R_Compact;Bil;Seriemodstand 1 kΩ fra GPIO til MX1508 IN. Begrænser strømmen ind i en strømløs MX1508, når Gen 3 (motorgren) ikke er sat i. Afløser 100 Ω (rev 22).;no

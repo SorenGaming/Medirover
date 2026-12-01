@@ -4,7 +4,7 @@
 1;D510;Front: 12 x RGB -> hvid;Valgt af bruger
 1;D511;Bag: 12 x RGB -> rød;Valgt af bruger
 1;J101;USB-C breakout / NB10000 Gen 3;Blåt USB-C-breakout til Gen 3. VBUS 5 V og fælles GND. To indbyggede 5,1 kΩ Rd på CC1 og CC2.
-1;J102;USB-C breakout / NB10000 Gen 1;Grønt USB-C-breakout til Gen 1. VBUS 5 V og fælles GND. Montér R103 og R104 som én ekstern 5,1 kΩ Rd fra hver CC-linje til GND.
+1;J102;USB-C breakout / NB10000 Gen 1;Grønt USB-C-breakout til Gen 1. VBUS 5 V og fælles GND. To indbyggede 5,1 kΩ Rd på CC1 og CC2.
 1;JP302;Encoder 5 V / lukket;Montér jumper. Encoderne skal have 5 V: deres 10k pull-up og R314-R317 giver 3,0 V signal.
 1;M301;Venstre: JGA25-371 / 6 V / 100 RPM;SKU-GS20173-05. Encoder 5 V. A/B er open-collector med 10k pull-up på encoderprintet (målt). A/B går direkte til GPIO35/32 med 15k til GND (R317/R314), rev 30.
 1;M302;Højre: JGA25-371 / 6 V / 100 RPM;SKU-GS20173-05. Encoder 5 V. A/B er open-collector med 10k pull-up på encoderprintet (målt). A/B går direkte til GPIO33/25 med 15k til GND (R315/R316), rev 30.
