@@ -1240,7 +1240,7 @@
         <mxCell id="v288" value="Robotten vender" style="text;html=0;whiteSpace=wrap;overflow=hidden;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=23;fontColor=#F4F7F8;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="610" y="1095" width="325" height="35" />
         </mxCell>
-        <mxCell id="v289" value="Lågen lukker" style="text;html=0;whiteSpace=wrap;overflow=hidden;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=23;fontColor=#F4F7F8;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+        <mxCell id="v289" value="Låget lukker" style="text;html=0;whiteSpace=wrap;overflow=hidden;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=23;fontColor=#F4F7F8;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1005" y="1095" width="350" height="35" />
         </mxCell>
         <mxCell id="v290" value="" style="shape=rect;rounded=1;arcSize=14;fillColor=#33576C;strokeColor=#7BA4C0;strokeWidth=2;shadow=0;" vertex="1" parent="1">

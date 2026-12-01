@@ -947,25 +947,25 @@
         <mxCell id="central-network" value="Andet LAN" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=25;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=1;arcSize=10;fillColor=none;strokeColor=#707070;dashed=1;dashPattern=6 4;align=left;verticalAlign=top;spacingTop=18;spacingLeft=20;" vertex="1" parent="1">
           <mxGeometry x="1240" y="160" width="480" height="390" as="geometry" />
         </mxCell>
-        <mxCell id="operator" value="Windows-laptop&#10;Betjening og udvikling" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
+        <mxCell id="operator" value="Windows-laptop&#10;Betjening" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
           <mxGeometry x="40" y="90" width="250" height="110" as="geometry" />
         </mxCell>
         <mxCell id="server" value="Ubuntu-lokalserver&#10;FastAPI / hjemmeside&#10;PostgreSQL / Bash-backup" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
           <mxGeometry x="360" y="75" width="340" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="local-switch" value="Cisco-switch&#10;VLAN" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
+        <mxCell id="local-switch" value="Cisco-switch S1&#10;VLAN 10 · 20 · 99" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
           <mxGeometry x="360" y="280" width="230" height="75" as="geometry" />
         </mxCell>
-        <mxCell id="router-a" value="Cisco-router A&#10;ACL / firewall" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
+        <mxCell id="router-a" value="Cisco-router R1&#10;NAT · ACL" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="local">
           <mxGeometry x="850" y="280" width="190" height="75" as="geometry" />
         </mxCell>
-        <mxCell id="router-b" value="Cisco-router B&#10;ACL / firewall" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="central-network">
+        <mxCell id="router-b" value="Cisco-router R2&#10;OSPF" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="central-network">
           <mxGeometry x="30" y="280" width="190" height="75" as="geometry" />
         </mxCell>
-        <mxCell id="central-switch" value="Cisco-switch&#10;VLAN" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="central-network">
+        <mxCell id="central-switch" value="Switch S1&#10;VLAN 30 · 199" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="central-network">
           <mxGeometry x="270" y="280" width="170" height="75" as="geometry" />
         </mxCell>
-        <mxCell id="central-pc" value="Windows-laptop&#10;Central PostgreSQL&#10;Separate backupfiler" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="central-network">
+        <mxCell id="central-pc" value="Windows-laptop&#10;Central PostgreSQL&#10;Modtager daglig backup" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="central-network">
           <mxGeometry x="40" y="75" width="400" height="140" as="geometry" />
         </mxCell>
         <mxCell id="operator-cable" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="operator" target="local-switch">
@@ -975,7 +975,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="operator-vlan-label" value="Ethernet" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=19;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
+        <mxCell id="operator-vlan-label" value="Wi-Fi via AP" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=19;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
           <mxGeometry x="240" y="395" width="150" height="30" as="geometry" />
         </mxCell>
         <mxCell id="server-cable" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="server" target="local-switch">
@@ -1009,13 +1009,13 @@
         <mxCell id="base-esp" value="ESP-32D gateway&#10;MicroPython" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=23;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="base">
           <mxGeometry x="40" y="85" width="300" height="85" as="geometry" />
         </mxCell>
-        <mxCell id="base-parts" value="Hall + lågkontakt + MG90S&#10;Aflåst påfyldningsrum" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="base">
+        <mxCell id="base-parts" value="Hall + reed + MG90S&#10;Medicinrum med låg" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="base">
           <mxGeometry x="40" y="270" width="300" height="100" as="geometry" />
         </mxCell>
         <mxCell id="base-io" value="GPIO / PWM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="base-esp" target="base-parts">
           <mxGeometry relative="1" x="0" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="base-supply" value="USB: ESP32 + Hall&#10;Separat 5 V: servo" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="base">
+        <mxCell id="base-supply" value="USB: ESP32 + lågkontakt&#10;5 V-adapter: Hall + servo" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="base">
           <mxGeometry x="30" y="380" width="320" height="28" as="geometry" />
         </mxCell>
         <mxCell id="usb" value="USB / UART" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="server" target="base-esp">
@@ -1039,10 +1039,10 @@
         <mxCell id="regulator" value="Separate 5 V-grene&#10;MT3608 → 12 V blæser" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=1;arcSize=10;" vertex="1" parent="robot">
           <mxGeometry x="30" y="215" width="210" height="85" as="geometry" />
         </mxCell>
-        <mxCell id="actuators" value="MX1508 + 2 DC-motorer&#10;MG90S + LED / NeoPixel" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="robot">
+        <mxCell id="actuators" value="MX1508 + 2 DC-motorer&#10;MG90S + 2 NeoPixel-ringe" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="robot">
           <mxGeometry x="335" y="215" width="300" height="85" as="geometry" />
         </mxCell>
-        <mxCell id="sensors" value="3 × IR · 2 × encoder&#10;2 × HC-SR04 · låg · DHT11" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="robot">
+        <mxCell id="sensors" value="3 × IR · 2 × encoder · 2 × HC-SR04&#10;reed-lågkontakt · DHT11" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="robot">
           <mxGeometry x="30" y="340" width="605" height="60" as="geometry" />
         </mxCell>
         <mxCell id="battery-regulator" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#A6A6A6;strokeWidth=2.5;endArrow=block;endFill=1;startArrow=none;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="battery" target="regulator">
@@ -1079,13 +1079,13 @@
         <mxCell id="station-1-esp" value="ESP-32D&#10;MicroPython" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="station-1">
           <mxGeometry x="20" y="85" width="180" height="85" as="geometry" />
         </mxCell>
-        <mxCell id="station-1-parts" value="Hall-sensor&#10;Kvitteringsknap" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="station-1">
+        <mxCell id="station-1-parts" value="Hall-sensor&#10;Knap + 2 LED" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="station-1">
           <mxGeometry x="20" y="270" width="180" height="100" as="geometry" />
         </mxCell>
         <mxCell id="station-1-io" value="GPIO" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="station-1-parts" target="station-1-esp">
           <mxGeometry relative="1" x="0" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="station-1-supply" value="Fast forsyning" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=center;spacing=0;" vertex="1" parent="station-1">
+        <mxCell id="station-1-supply" value="5 V-adapter" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=center;spacing=0;" vertex="1" parent="station-1">
           <mxGeometry x="20" y="380" width="180" height="28" as="geometry" />
         </mxCell>
         <mxCell id="station-2" value="Station 2  |  Enhed 4" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=25;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=1;arcSize=10;fillColor=none;strokeColor=#707070;dashed=1;dashPattern=6 4;align=left;verticalAlign=top;spacingTop=18;spacingLeft=20;fontSize=21;spacingLeft=12;" vertex="1" parent="1">
@@ -1094,13 +1094,13 @@
         <mxCell id="station-2-esp" value="ESP-32D&#10;MicroPython" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="station-2">
           <mxGeometry x="20" y="85" width="180" height="85" as="geometry" />
         </mxCell>
-        <mxCell id="station-2-parts" value="Hall-sensor&#10;Kvitteringsknap" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="station-2">
+        <mxCell id="station-2-parts" value="Hall-sensor&#10;Knap + 2 LED" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;" vertex="1" parent="station-2">
           <mxGeometry x="20" y="270" width="180" height="100" as="geometry" />
         </mxCell>
         <mxCell id="station-2-io" value="GPIO" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="station-2-parts" target="station-2-esp">
           <mxGeometry relative="1" x="0" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="station-2-supply" value="Fast forsyning" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=center;spacing=0;" vertex="1" parent="station-2">
+        <mxCell id="station-2-supply" value="5 V-adapter" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=center;spacing=0;" vertex="1" parent="station-2">
           <mxGeometry x="20" y="380" width="180" height="28" as="geometry" />
         </mxCell>
         <mxCell id="radio-robot" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F2F2F2;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;fontColor=#F2F2F2;fontSize=19;fontFamily=Arial;labelBackgroundColor=#111111;spacing=5;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=8 5;" edge="1" parent="1" source="base-esp" target="robot-esp">
@@ -1132,13 +1132,13 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="radio-label" value="ESP-NOW | Kryptering planlagt · implementering/test afventer" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
+        <mxCell id="radio-label" value="ESP-NOW · unicast med kvittering" style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
           <mxGeometry x="740" y="566" width="990" height="34" as="geometry" />
         </mxCell>
         <mxCell id="legend" value="Hvide pile: data og styring. Stiplede pile: ESP-NOW. Grå pile: strømforsyning." style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=21;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
           <mxGeometry x="60" y="1210" width="1680" height="32" as="geometry" />
         </mxCell>
-        <mxCell id="notes" value="Plan: HTTPS og SSH. Lågeåbning kræver stilstand, IR-stop og gyldig Hall-bekræftelse fra korrekt station for aktiv tur." style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=19;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
+        <mxCell id="notes" value="HTTPS og SSH fra betjeningen. Låget åbner kun ved stilstand på stopstregen og Hall-bekræftelse fra den rigtige station for den aktive tur." style="shape=rect;whiteSpace=wrap;html=0;fillColor=#111111;strokeColor=#A6A6A6;strokeWidth=1.8;fontColor=#F2F2F2;fontFamily=Arial;fontSize=19;fontStyle=0;align=center;verticalAlign=middle;spacing=10;shadow=0;rounded=0;arcSize=10;fillColor=none;strokeColor=none;align=left;spacing=0;" vertex="1" parent="1">
           <mxGeometry x="60" y="1255" width="1680" height="40" as="geometry" />
         </mxCell>
       </root>
