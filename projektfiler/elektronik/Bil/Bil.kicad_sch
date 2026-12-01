@@ -5,7 +5,7 @@
 	(paper "A2")
 	(title_block
 		(title "Medirover – kredsløbsdiagram for robotten")
-		(date "2026-11-26")
+		(date "2026-12-01")
 		(rev "${REV}")
 		(company "Gruppe 3B10")
 		(comment 1 "Søren Christian Nørgaard van Hauen og Isak Victor Svendsen")
@@ -2554,68 +2554,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 185.42 66.04 0.0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 93908eae-11c4-42d8-9191-58ea0a1778b6)
-		(property "Reference" "R103" (at 187.96 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "5k1 / 1%" (at 187.96 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 99.06 148.59 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Datasheet" "" (at 99.06 148.59 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Status" "Én Rd pr. CC-ben; indbygget på modtagerprint ELLER ekstern, ikke begge."
-			(at 99.06 148.59 0)
-			(effects (font (size 1.27 1.27)) (justify left) hide)
-		)
-		(pin "1"
-			(uuid 451c977c-2f8a-4f8f-8637-37b42740a240)
-		)
-		(pin "2"
-			(uuid 418e8503-76f0-4f07-abf3-8d4f9e340ab7)
-		)
-		(instances
-			(project "Bil"
-				(path "/bf6da1e9-653c-4a76-8250-ef88c53931de"
-					(reference "R103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 167.64 66.04 0.0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 7e486bb6-2f2a-459f-9af5-5baa1bd4bfb0)
-		(property "Reference" "R104" (at 170.18 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "5k1 / 1%" (at 170.18 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 87.63 148.59 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Datasheet" "" (at 87.63 148.59 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Status" "Én Rd pr. CC-ben; indbygget på modtagerprint ELLER ekstern, ikke begge."
-			(at 87.63 148.59 0)
-			(effects (font (size 1.27 1.27)) (justify left) hide)
-		)
-		(pin "1"
-			(uuid 8df814b1-19f5-4d2e-b277-9e941fa6f837)
-		)
-		(pin "2"
-			(uuid 89bdfa60-09ba-4596-b81e-10462c295bea)
-		)
-		(instances
-			(project "Bil"
-				(path "/bf6da1e9-653c-4a76-8250-ef88c53931de"
-					(reference "R104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Medirover:C_Polarized_Compact")
 		(at 440.69 97.79 0.0)
 		(unit 1)
@@ -4478,6 +4416,14 @@
 		)
 	)
 	(no_connect
+		(at 151.13 46.99)
+		(uuid 02b35a04-1aa7-48c4-b432-23d20802650c)
+	)
+	(no_connect
+		(at 151.13 48.26)
+		(uuid b99cab44-cd8c-4719-a623-b592ec6a7cdf)
+	)
+	(no_connect
 		(at 50.8 46.99)
 		(uuid efd5bb49-e358-42c5-a60d-5ced48ec92c2)
 	)
@@ -5128,56 +5074,6 @@
 			(project "Bil"
 				(path "/bf6da1e9-653c-4a76-8250-ef88c53931de"
 					(reference "#PWR4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Medirover:GND_Compact")
-		(at 167.64 69.85 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid d0cf2cf9-063e-42d3-9c5d-f3159adff96a)
-		(property "Reference" "#PWR5" (at 167.64 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Value" "GND" (at 167.64 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Footprint" "" (at 167.64 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Datasheet" "" (at 167.64 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Status" "Referencepotentiale" (at 167.64 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(pin "1"
-			(uuid 2be9a21f-bda3-4584-9d19-4d114159f127)
-		)
-		(instances
-			(project "Bil"
-				(path "/bf6da1e9-653c-4a76-8250-ef88c53931de"
-					(reference "#PWR5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Medirover:GND_Compact")
-		(at 185.42 69.85 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid af81be56-8fc3-4bc6-b461-82ca766e90a4)
-		(property "Reference" "#PWR6" (at 185.42 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Value" "GND" (at 185.42 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Footprint" "" (at 185.42 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Datasheet" "" (at 185.42 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(property "Status" "Referencepotentiale" (at 185.42 69.85 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-		(pin "1"
-			(uuid 2be9a21f-bda3-4584-9d19-4d114159f127)
-		)
-		(instances
-			(project "Bil"
-				(path "/bf6da1e9-653c-4a76-8250-ef88c53931de"
-					(reference "#PWR6")
 					(unit 1)
 				)
 			)
@@ -6681,16 +6577,6 @@
 		(at 292.1 180.34 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid 0a1d9b20-8137-5496-a8ee-2d0ca4c0e0d3)
-	)
-	(wire
-		(pts (xy 185.42 62.23) (xy 185.42 46.99))
-		(stroke (width 0) (type default))
-		(uuid f227e552-dff3-56ac-b1b6-767d88cb2450)
-	)
-	(wire
-		(pts (xy 185.42 46.99) (xy 151.13 46.99))
-		(stroke (width 0) (type default))
-		(uuid d9177cf9-222e-54d8-8fe1-6b3b4d2b72ce)
 	)
 	(wire
 		(pts (xy 49.53 120.65) (xy 49.53 115.57))
@@ -8776,16 +8662,6 @@
 		(pts (xy 339.09 293.37) (xy 412.75 293.37))
 		(stroke (width 0) (type default))
 		(uuid "348b3223-6ae4-4e1b-b1f3-594756aa216c")
-	)
-	(wire
-		(pts (xy 167.64 62.23) (xy 167.64 48.26))
-		(stroke (width 0) (type default))
-		(uuid "46aeb282-a1fc-4b96-9d36-7501afe3bbf8")
-	)
-	(wire
-		(pts (xy 167.64 48.26) (xy 151.13 48.26))
-		(stroke (width 0) (type default))
-		(uuid "e6d23274-1f0d-4e92-8b3f-75f395c51658")
 	)
 	(wire
 		(pts (xy 151.13 43.18) (xy 186.69 43.18))
