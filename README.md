@@ -8,6 +8,7 @@ Medirover er en prototype, der transporterer en lukket pakke med attrapmedicin f
 | --- | --- |
 | [`firmware`](firmware/) | MicroPython til bil, base og de to stationer. |
 | [`lokalserver`](lokalserver/) | Hjemmeside, FastAPI, UART, PostgreSQL-skema, tests og driftsscripts. |
+| [`testprogrammer`](testprogrammer/) | Bilens testprogrammer og kalibreringsprogram, som bilag 4 viser udskrifter fra. Ikke en del af det endelige system. |
 | [`projektfiler`](projektfiler/) | Projektforslag, systemtegninger, Packet Tracer, KiCad, CAD og projektstyring. |
 | [`dokumentation`](dokumentation/) | Testbeviser, netværksoversigt og guide til installation og drift. |
 
